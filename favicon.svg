@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Rounded Background Container -->
+  <rect width="128" height="128" rx="24" fill="#071714"/>
+  
+  <!-- Outer Islamic 8-Point Geometric Star -->
+  <path d="M64 16 L76 44 L106 44 L82 62 L92 90 L64 74 L36 90 L46 62 L22 44 L52 44 Z" 
+        fill="#064e3b" 
+        stroke="#c5a880" 
+        stroke-width="3" 
+        stroke-linejoin="round"/>
+        
+  <!-- Inner Open Book Emblem -->
+  <path d="M64 72 C60 65 46 65 42 66 L42 49 C46 48 60 48 64 53 C68 48 82 48 86 49 L86 66 C82 65 68 65 64 72 Z" 
+        fill="none" 
+        stroke="#c5a880" 
+        stroke-width="2.5" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+        
+  <!-- Book Spine Center Divider -->
+  <path d="M64 53 L64 72" 
+        stroke="#c5a880" 
+        stroke-width="2" 
+        stroke-linecap="round"/>
+</svg>

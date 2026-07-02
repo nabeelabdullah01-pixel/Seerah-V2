@@ -1,0 +1,9 @@
+# ==========================================
+# robots.txt for The Seerah Project
+# ==========================================
+
+User-agent: *
+Allow: /
+
+# Sitemap XML URL reference
+Sitemap: sitemap.xml
